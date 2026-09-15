@@ -11,7 +11,7 @@ You wake up on a strange island full of gold waiting to be plundered. The only p
 * Rooms are reset when the player dies. 
 * They can reclaim their coins by returning to the room where they died.
 
-## Player Character and Combat
+## Player Character, Interactions and Combat
 <img width="250" height="250" alt="image" src="https://github.com/user-attachments/assets/236a9763-1cfa-4e76-bb13-6a0cdd356672" />
 
 ### Player Description
@@ -24,4 +24,8 @@ The player is a nameless, silent hero with a heart of gold, and that ain't norma
 * The player jumps into a vat of poison while occupying a piece of meat. When the mimic eats them, the mimic becomes poisoned and takes damage over time.
 * A switch lies beyond a spike pit that would drop and anvil onto a mimic protected by a barrier. To cross the spike pit, they put on a suit of armor to avoid the damage that would kill them.  
 * Multistep solution could be employed to have more gameplay variety.
+
+### Merchant Interactions
+* In addition to allowing the player to spend coin to heal in between dungeon sections, the merchant sells various goods that can help the player along.
+* * One of these could be the Boss Key that allows the player to enter the boss room of the dungeon. If the price is set high, the player will have to weigh progression with the ability to heal. 
 
