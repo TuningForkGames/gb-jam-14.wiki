@@ -36,6 +36,8 @@ The player is a nameless, silent hero with a heart of gold, and that ain't norma
   * Reset Button (return to last check point without losing gold)
   * One Time Use Weapons? ie Throwing Stars, Flintlock Pistol, Fireball Scroll for last resort combat
 
+_Note: We also might consider making all items purchasable and encourage the player to prepare and approach problems the way the see fit_
+
 ### Consumables
 To use consumables the player will press the "select" button to open a menu to select and use a consumable, ie health potion or mimic bait. Most items the player can add to their inventory will be one time use and replenished with gold. 
 
