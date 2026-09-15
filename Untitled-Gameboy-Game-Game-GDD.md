@@ -27,5 +27,5 @@ The player is a nameless, silent hero with a heart of gold, and that ain't norma
 
 ### Merchant Interactions
 * In addition to allowing the player to spend coin to heal in between dungeon sections, the merchant sells various goods that can help the player along.
- * One of these could be the Boss Key that allows the player to enter the boss room of the dungeon. If the price is set high, the player will have to weigh progression with the ability to heal. 
+  * One of these could be the Boss Key that allows the player to enter the boss room of the dungeon. If the price is set high, the player will have to weigh progression with the ability to heal. 
 
