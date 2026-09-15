@@ -4,6 +4,7 @@ You wake up on a strange island full of gold waiting to be plundered. The only p
 # Gameplay
 ## Core Loop
 * The player explores a series of room, each of which has mimic chest that contains a gold coin.
+* Regular chests also contain coins, but could potentially be a mimic that eats the player when the chest is opened.
 * The player must use the objects in the room to defeat the mimic (or incapacitate them) and collect the coin.
 * Mimics could drop a coin or be guarding one
 * Potential Stealth gameplay?
