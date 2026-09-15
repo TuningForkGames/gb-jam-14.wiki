@@ -13,4 +13,11 @@ You wake up on a strange island full of gold waiting to be plundered. The only p
 ## Player Character and Combat
 <img width="250" height="250" alt="image" src="https://github.com/user-attachments/assets/236a9763-1cfa-4e76-bb13-6a0cdd356672" />
 
-The player is a nameless, silent hero with a heart of gold, and that ain't normal, so he has to convert gold into health with the help of mysterious shopkeeper that appears in the dungeon every few rooms. The player has no combat abilities, but they are adept at using objects to protect themselves.  
+The player is a nameless, silent hero with a heart of gold, and that ain't normal, so he has to convert gold into health with the help of mysterious shopkeeper that appears in the dungeon every few rooms. The player has no innate combat abilities, but they are adept at using objects to protect themselves and attack enemies. The player interacts with the object by jumping inside of it and by doing so, they in essence become the object (kind of like a mimic!)
+
+### Potential Combat and Traversal Scenarios
+* The player dives into a TNT barrel and allows a mimic to eat them. They jump out of the mimic just as the barrel explodes.
+* The player jumps into a canon that they can place anywhere in the room and fire with the A button. The canon could damage a mimic directly, break a fragile wall or activate some kind of trap.
+* The player pretends to be a mimic by jumping into a chest. The mimic is charmed and follows the player. The player can lead them to a deadly trap such as a spike pit. 
+* The player jumps into a vat of poison while occupying a piece of meat. When the mimic eats them, the mimic becomes poisoned and takes damage over time.
+* A switch lies beyond a spike pit that would drop and anvil onto a mimic protected by a barrier. To cross the spike pit, they put on a suit of armor to avoid the damage that would kill them.  
