@@ -34,9 +34,13 @@ The player is a nameless, silent hero with a heart of gold, and that ain't norma
   * Permanent upgrades to health, armor charges, or upgrades that change the effectiveness of certain items
   * Mimic Bait (throw in front of chest to check if it's a mimic)
   * Reset Button (return to last check point without losing gold)
+  * One Time Use Weapons? ie Throwing Stars, Flintlock Pistol, Fireball Scroll for last resort combat
 
 ### Consumables
-To use consumables the player will press the "select" button to open a menu to select and use a consumable, ie health potion or mimic bait. 
+To use consumables the player will press the "select" button to open a menu to select and use a consumable, ie health potion or mimic bait. Most items the player can add to their inventory will be one time use and replenished with gold. 
+
+### User Interface
+The player will used the select button to access their consumable inventory and the start button will bring up the game menu with an option to quit or reset to checkpoint (at the cost of their gold.)
 
  
 
