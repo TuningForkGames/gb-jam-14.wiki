@@ -9,4 +9,4 @@ You wake up on a strange island full of gold waiting to be plundered. The only p
 * Rooms are reset when the player dies. 
 * They can reclaim their coins by returning to the room where they died.
 
-<img width="1280" height="1280" alt="image" src="https://github.com/user-attachments/assets/236a9763-1cfa-4e76-bb13-6a0cdd356672" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/236a9763-1cfa-4e76-bb13-6a0cdd356672" />
