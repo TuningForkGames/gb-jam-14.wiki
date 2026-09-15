@@ -4,7 +4,8 @@ You wake up on a strange island full of gold waiting to be plundered. The only p
 # Gameplay
 ## Core Loop
 * The player explores a series of room, each of which has mimic chest that contains a gold coin.
-* The player must use the objects in the room to defeat the mimic and collect the coin.
+* The player must use the objects in the room to defeat the mimic (or incapacitate them) and collect the coin.
+* Mimics could drop a coin or be guarding one
 * With coins the player can purchase consumables and items to make their journey easier.
 * When the player dies, they drop their coins and start over from their last checkpoint (typically a merchant room)
 * Rooms are reset when the player dies. 
@@ -22,3 +23,5 @@ The player is a nameless, silent hero with a heart of gold, and that ain't norma
 * The player pretends to be a mimic by jumping into a chest. The mimic is charmed and follows the player. The player can lead them to a deadly trap such as a spike pit. 
 * The player jumps into a vat of poison while occupying a piece of meat. When the mimic eats them, the mimic becomes poisoned and takes damage over time.
 * A switch lies beyond a spike pit that would drop and anvil onto a mimic protected by a barrier. To cross the spike pit, they put on a suit of armor to avoid the damage that would kill them.  
+* Multistep solution could be employed to have more gameplay variety.
+
