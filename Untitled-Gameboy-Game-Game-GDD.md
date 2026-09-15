@@ -13,6 +13,7 @@ You wake up on a strange island full of gold waiting to be plundered. The only p
 ## Player Character and Combat
 <img width="250" height="250" alt="image" src="https://github.com/user-attachments/assets/236a9763-1cfa-4e76-bb13-6a0cdd356672" />
 
+### Player Description
 The player is a nameless, silent hero with a heart of gold, and that ain't normal, so he has to convert gold into health with the help of mysterious shopkeeper that appears in the dungeon every few rooms. The player has no innate combat abilities, but they are adept at using objects to protect themselves and attack enemies. The player interacts with the object by jumping inside of it and by doing so, they in essence become the object (kind of like a mimic!)
 
 ### Potential Combat and Traversal Scenarios
