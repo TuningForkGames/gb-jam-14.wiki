@@ -1,1 +1,2 @@
-# Elevator Pitch[insert text]
+# Elevator Pitch
+You wake up on a strange island full of gold waiting to be plundered. The only problem is some of the treasures chest eat people! Explore a dungeon fraught with danger and use your wits to defeat the mimics. Use the 
