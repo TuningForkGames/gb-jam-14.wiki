@@ -12,3 +12,5 @@ You wake up on a strange island full of gold waiting to be plundered. The only p
 
 ## Player Character
 <img width="250" height="250" alt="image" src="https://github.com/user-attachments/assets/236a9763-1cfa-4e76-bb13-6a0cdd356672" />
+
+The player is a nameless, silent hero with a heart of gold, and that ain't normal, so he has to convert gold into health with the help of mysterious shopkeeper that appears in the dungeon every few rooms. 
