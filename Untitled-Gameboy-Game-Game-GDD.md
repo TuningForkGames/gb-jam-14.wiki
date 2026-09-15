@@ -45,5 +45,7 @@ To use consumables the player will press the "select" button to open a menu to s
 ### User Interface
 The player will used the select button to access their consumable inventory and the start button will bring up the game menu with an option to quit or reset to checkpoint (at the cost of their gold.)
 
+## Dungeon Layout
+Dungeons will be built out of 10x9 tile rooms that are connected together. Each room will contain coins to collect and a combat encounter or traversal problem. 
  
 
