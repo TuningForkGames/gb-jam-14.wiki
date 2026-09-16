@@ -37,14 +37,20 @@ Start
 Directional Pad
 * 4 Directional Movement
 
+### Combat
+Mimics are tough, and the player will need to employ powerful items to defeat them and claim their treasure. To do this, the player can use explosive barrels they find the environment, trick the mimic into falling into a trap by wearing an empty treasure chest, using a 3 shot pistol or a myriad of other items found in the dungeon or shop.
+
+Most weapons have ammunition or durability and they can't be repaired or reloaded, therefore when they are expended, it is best to chuck it at an enemy and improvise from there. Defeating enemies often rewards the player with more gold than would be found from normal chests. 
 
 ### Consumables
-To use consumables the player will press the "select" button to open a menu to select and use a consumable, ie health potion or mimic bait. Most items the player can add to their inventory will be one time use and replenished with gold. 
+A player can use a consumable if is equipped to either their A or B slots. Tapping the button will consume the item.
 
 ### User Interface
-The player will used the select button to access their consumable inventory and the start button will bring up the game menu with an option to quit or reset to checkpoint (at the cost of their gold.)
+The player can see which items they have equipped in their A and B slots in the top Right corner. On the top left, they can see their gold
 
 ## Dungeon Layout
 Dungeons will be built out of 10x9 tile rooms that are connected together. Each room will contain coins to collect and a combat encounter or traversal problem. 
+
+## Art Assets
  
 
