@@ -1,0 +1,1 @@
+[x] Base Player Sprite
