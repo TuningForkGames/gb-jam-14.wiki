@@ -8,6 +8,6 @@ Quick Resources:
 
 Colors:
 * `#f9ffb3` $\color{#f9ffb3}{\blacksquare}$
-* `#abcc47`
-* `#3d8026`
-* `#00131a`
+* `#abcc47` $\color{#abcc47}{\blacksquare}$
+* `#3d8026` $\color{#3d8026}{\blacksquare}$
+* `#00131a` $\color{#00131a}{\blacksquare}$
