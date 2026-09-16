@@ -14,27 +14,29 @@ You wake up on a strange island full of gold waiting to be plundered. The only p
 <img width="250" height="250" alt="image" src="https://github.com/user-attachments/assets/236a9763-1cfa-4e76-bb13-6a0cdd356672" />
 
 ### Player Description
-The player is a nameless, silent hero with a heart of gold, and that ain't normal, so he has to convert gold into health with the help of mysterious shopkeeper that appears in the dungeon every few rooms. The player has no innate combat abilities, but they are adept at using objects to protect themselves and attack enemies. The player interacts with the object by jumping inside of it and by doing so, they in essence become the object (kind of like a mimic!)
+The player is a nameless, silent adventurer that uses purchased and found items to explore a vast dungeon, gathering gold coins as they go. On this island gold is king and the player will need to make decisions on how best to use this resource. Do they heal up after a difficult dungeon section, buy upgrades that make them more powerful, or purchase new weapons that make short work of enemies but have limited uses?
 
-### Potential Combat and Traversal Scenarios
-* The player dives into a TNT barrel and allows a mimic to eat them. They jump out of the mimic just as the barrel explodes.
-* The player jumps into a canon that they can place anywhere in the room and fire with the A button. The canon could damage a mimic directly, break a fragile wall or activate some kind of trap.
-* The player pretends to be a mimic by jumping into a chest. The mimic is charmed and follows the player. The player can lead them to a deadly trap such as a spike pit. 
-* Charm creatures to fight mimics for you?
-* The player jumps into a vat of poison while occupying a piece of meat. When the mimic eats them, the mimic becomes poisoned and takes damage over time.
-* A switch lies beyond a spike pit that would drop and anvil onto a mimic protected by a barrier. To cross the spike pit, they put on a suit of armor to avoid the damage that would kill them.  
-* Multistep solutions could be employed to have more gameplay variety.
+### Controls
+A Button
+* Tap with no item to pick up an item
+* Tap while holding an item to use it's primary function
+* Hold to throw the item
 
-### Merchant Interactions
-* In addition to allowing the player to spend coin to heal in between dungeon sections, the merchant sells various goods that can help the player along.
-  * One of these could be the Boss Key that allows the player to enter the boss room of the dungeon. If the price is set high, the player will have to weigh progression with the ability to heal.
-  * The player could potentially purchase a single use health potion that can only be used in the dungeon
-  * Permanent upgrades to health, armor charges, or upgrades that change the effectiveness of certain items
-  * Mimic Bait (throw in front of chest to check if it's a mimic)
-  * Reset Button (return to last check point without losing gold)
-  * One Time Use Weapons? ie Throwing Stars, Flintlock Pistol, Fireball Scroll for last resort combat
+B Button
+* Tap with no item to pick up an item
+* Tap while holding an item to use it's primary function
+* Hold to throw the item
 
-_Note: We also might consider making all items purchasable and encourage the player to prepare and approach problems the way they see fit_
+Select
+* Unused
+
+Start
+* Pause Game
+* Access Game Menu?
+
+Directional Pad
+* 4 Directional Movement
+
 
 ### Consumables
 To use consumables the player will press the "select" button to open a menu to select and use a consumable, ie health potion or mimic bait. Most items the player can add to their inventory will be one time use and replenished with gold. 
