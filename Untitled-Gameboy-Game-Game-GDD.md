@@ -50,6 +50,15 @@ A player can use an item if is equipped to either their A or B slots. Tapping th
 * Phase Potion - Allows the player to walk through certain obstacles for 3 seconds. 
 * Throwing Knife - Throw at an enemy for high damage or stab for low damage. Can be retrieved from dead enemies if thrown at them. 
 * Rusty Sword - Swing at enemy for great damage, breaks after x number of uses. Can throw the the hilt after it breaks. 
+* Flintlock Pistol - Instant kill for any enemy. 1 shot only. Throwing does small damage.
+* Small Dynamite Barrel - Thrown for instant large damage. Can also be placed to detonate after a countdown or detonated by throwing another item at it. 
+
+## Two handed items
+Some items can only be carried if they occupy both the A and B slots. These are large objects that can't be thrown very far and decrease the players speed. Two handed items can be picked up by holding either the A or B button. Any other items held will be dropped. Otherwise, some of them can be interacted with by tapping either button when they are placed in the world. 
+* Large Dynamite barrel - same as the small, but can only be thrown a short distance. 
+* Large Barrel - can be placed in front of the player to block incoming projectiles.
+* Shield - carried by player and blocks incoming projectiles. 
+* Canon - can be moved and fired by the player. Single shot. 
 
 ## User Interface
 The player can see which items they have equipped in their A and B slots in the top Right corner. On the top left, they can see their gold
