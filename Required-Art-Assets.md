@@ -1,1 +1,1 @@
-[x] Base Player Sprite
+- [x] Base Player Sprite
