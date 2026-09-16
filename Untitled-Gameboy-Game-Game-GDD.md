@@ -10,13 +10,13 @@ You wake up on a strange island full of gold waiting to be plundered. The only p
 * On Death, the player returns to the nearest checkpoint (typically a merchant room.)
 * From here, they can plan their next move and attempt the dungeon section again.
 
-## Player Character, Interactions and Combat
+# Player Character, Interactions and Combat
 <img width="250" height="250" alt="image" src="https://github.com/user-attachments/assets/236a9763-1cfa-4e76-bb13-6a0cdd356672" />
 
-### Player Description
+## Player Description
 The player is a nameless, silent adventurer that uses purchased and found items to explore a vast dungeon, gathering gold coins as they go. On this island gold is king and the player will need to make decisions on how best to use this resource. Do they heal up after a difficult dungeon section, buy upgrades that make them more powerful, or purchase new weapons that make short work of enemies but have limited uses?
 
-### Controls
+## Controls
 A Button
 * Tap with no item to pick up an item
 * Tap while holding an item to use it's primary function
@@ -37,15 +37,15 @@ Start
 Directional Pad
 * 4 Directional Movement
 
-### Combat
+## Combat
 Mimics are tough, and the player will need to employ powerful items to defeat them and claim their treasure. To do this, the player can use explosive barrels they find the environment, trick the mimic into falling into a trap by wearing an empty treasure chest, using a 3 shot pistol or a myriad of other items found in the dungeon or shop.
 
 Most weapons have ammunition or durability and they can't be repaired or reloaded, therefore when they are expended, it is best to chuck it at an enemy and improvise from there. Defeating enemies often rewards the player with more gold than would be found from normal chests. 
 
-### Consumables
+## Consumables
 A player can use a consumable if is equipped to either their A or B slots. Tapping the button will consume the item.
 
-### User Interface
+## User Interface
 The player can see which items they have equipped in their A and B slots in the top Right corner. On the top left, they can see their gold
 
 ## Dungeon Layout
