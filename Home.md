@@ -7,7 +7,7 @@ Quick Resources:
 * Godot Documentation: https://docs.godotengine.org/en/stable/index.html
 
 Colors:
-* #f9ffb3
-* #abcc47
-* #3d8026
-* #00131a
+* `#f9ffb3`
+* `#abcc47`
+* `#3d8026`
+* `#00131a`
