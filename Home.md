@@ -7,7 +7,7 @@ Quick Resources:
 * Godot Documentation: https://docs.godotengine.org/en/stable/index.html
 
 Colors:
-* `#f9ffb3` $\color{green}{\blacksquare}$
+* `#f9ffb3` $\color{#f9ffb3}{\blacksquare}$
 * `#abcc47`
 * `#3d8026`
 * `#00131a`
