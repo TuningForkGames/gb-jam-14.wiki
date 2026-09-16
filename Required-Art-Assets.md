@@ -22,3 +22,6 @@
 - [ ] Dungeon Tile Variatons
 - [ ] UI Asset Placeholder ( See J'aime)
 - [ ] Checkpoint Tile
+- [ ] Arrow (For Arrow Trap)
+- [ ] Floor Spikes
+- [ ] General Dungeon Clutter (Skulls, stones, etc)
