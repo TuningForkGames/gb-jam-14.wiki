@@ -5,7 +5,9 @@
 - [ ] Player Pistol Animation
 - [ ] Player Throw Animation
 - [ ] Player Idle
+- [ ] Player Shield Animation
 - [ ] Placeholder for Additional Enemy Sprites
+- [ ] Shop Keeper
 
 ### Static Sprites
 - [ ] Health Potion Sprite
@@ -19,3 +21,4 @@
 - [x] Base Dungeon Tiles
 - [ ] Dungeon Tile Variatons
 - [ ] UI Asset Placeholder ( See J'aime)
+- [ ] Checkpoint Tile
