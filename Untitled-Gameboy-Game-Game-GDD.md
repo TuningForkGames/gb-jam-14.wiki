@@ -3,7 +3,7 @@ You wake up on a strange island full of gold waiting to be plundered. The only p
 
 # Gameplay
 ## Core Loop
-* The player explores a series of rooms, each of which has mimic chest that contains a gold coin.
+* The player explores a series of rooms, each of which has mimic chest and few that could contain gold coins. Mimic chests are guaranteed gold. 
 * Regular chests also contain coins, but could potentially be a mimic that eats the player when the chest is opened.
 * Chests remain empty once opened, but enemies reset when the player dies. Enemies can still be defeated for gold. 
 * The player uses items equipped either to their A button slot or B button slot to fight the mimics and other enemies to advance in the dungeon. 
