@@ -25,3 +25,10 @@
 - [ ] Arrow (For Arrow Trap)
 - [ ] Floor Spikes
 - [ ] General Dungeon Clutter (Skulls, stones, etc)
+
+### SFX
+- [ ] Hit Sound
+- [ ] Coin Sound
+- [ ] Menu Open/Close
+- [ ] Dialogue blips?
+- [ ] Footsteps
