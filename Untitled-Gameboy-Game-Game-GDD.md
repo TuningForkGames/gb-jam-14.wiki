@@ -69,5 +69,6 @@ and life. Pressing start pauses the game and shows a small menu that allows the 
 Dungeons will consist of large sections containing 10x9 tile rooms that are connected together. Each room will contain coins to collect and a combat encounter or traversal problem. Each section has one checkpoint that doubles as a shop. Dungeon rooms will be handmade for the first iteration. 
 
 ## Art Assets
+https://github.com/TuningForkGames/gb-jam-14/wiki/Required-Art-Assets
  
 
