@@ -52,6 +52,7 @@ A player can use an item if is equipped to either their A or B slots. Tapping th
 * Rusty Sword - Swing at enemy for great damage, breaks after x number of uses. Can throw the the hilt after it breaks. 
 * Flintlock Pistol - Instant kill for any enemy. 1 shot only. Throwing does small damage.
 * Small Dynamite Barrel - Thrown for instant large damage. Can also be placed to detonate after a countdown or detonated by throwing another item at it. 
+* Mimic Bait - Can be thrown or placed in front of a chest. If it's mimic it will activate but not immediately attack the player. 
 
 ## Two handed items
 Some items can only be carried if they occupy both the A and B slots. These are large objects that can't be thrown very far and decrease the players speed. Two handed items can be picked up by holding either the A or B button. Any other items held will be dropped. Otherwise, some of them can be interacted with by tapping either button when they are placed in the world. 
@@ -62,9 +63,10 @@ Some items can only be carried if they occupy both the A and B slots. These are 
 
 ## User Interface
 The player can see which items they have equipped in their A and B slots in the top Right corner. On the top left, they can see their gold
+and life. Pressing start pauses the game and shows a small menu that allows the player to quit or restart at the nearest checkpoint. 
 
 ## Dungeon Layout
-Dungeons will be built out of 10x9 tile rooms that are connected together. Each room will contain coins to collect and a combat encounter or traversal problem. 
+Dungeons will consist of large sections containing 10x9 tile rooms that are connected together. Each room will contain coins to collect and a combat encounter or traversal problem. Each section has one checkpoint that doubles as a shop. Dungeon rooms will be handmade for the first iteration. 
 
 ## Art Assets
  
