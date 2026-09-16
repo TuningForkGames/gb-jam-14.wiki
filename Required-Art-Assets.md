@@ -5,9 +5,17 @@
 - [ ] Player Pistol Animation
 - [ ] Player Throw Animation
 - [ ] Player Idle
+- [ ] Placeholder for Additional Enemy Sprites
 
 ### Static Sprites
 - [ ] Health Potion Sprite
 - [ ] Armor Potion Sprite
 - [ ] Throwing Knife Sprite
-- [ ]
+- [ ] Mimic Bait (Generic Food item?)
+- [ ] Flintlock Pistol
+- [ ] Rusty Sword
+- [ ] Shield
+- [x] Controller button sprites
+- [x] Base Dungeon Tiles
+- [ ] Dungeon Tile Variatons
+- [ ] UI Asset Placeholder ( See J'aime)
