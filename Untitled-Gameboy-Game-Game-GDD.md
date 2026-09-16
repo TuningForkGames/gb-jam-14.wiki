@@ -5,6 +5,7 @@ You wake up on a strange island full of gold waiting to be plundered. The only p
 ## Core Loop
 * The player explores a series of rooms, each of which has mimic chest that contains a gold coin.
 * Regular chests also contain coins, but could potentially be a mimic that eats the player when the chest is opened.
+* Chests remain empty once opened, but enemies reset when the player dies. Enemies can still be defeated for gold. 
 * The player uses items equipped either to their A button slot or B button slot to fight the mimics and other enemies to advance in the dungeon. 
 * The player uses coins at the merchant to purchase health, buffs and items. 
 * On Death, the player returns to the nearest checkpoint (typically a merchant room.)
@@ -42,8 +43,13 @@ Mimics are tough, and the player will need to employ powerful items to defeat th
 
 Most weapons have ammunition or durability and they can't be repaired or reloaded, therefore when they are expended, it is best to chuck it at an enemy and improvise from there. Defeating enemies often rewards the player with more gold than would be found from normal chests. 
 
-## Consumables
-A player can use a consumable if is equipped to either their A or B slots. Tapping the button will consume the item.
+## Consumables and Equipment (also technically consumables)
+A player can use an item if is equipped to either their A or B slots. Tapping the button will consume the item.
+* Health Potion - restores hp to maximum
+* Armor Potion - Gives the character 1 point of armor that will be used when taking damage. Armor absorbs damage but is consumed in the process.
+* Phase Potion - Allows the player to walk through certain obstacles for 3 seconds. 
+* Throwing Knife - Throw at an enemy for high damage or stab for low damage. Can be retrieved from dead enemies if thrown at them. 
+* Rusty Sword - Swing at enemy for great damage, breaks after x number of uses. Can throw the the hilt after it breaks. 
 
 ## User Interface
 The player can see which items they have equipped in their A and B slots in the top Right corner. On the top left, they can see their gold
