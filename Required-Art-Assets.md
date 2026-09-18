@@ -1,9 +1,9 @@
 ### Animated Sprites
 - [x] Base Player Sprite
 - [x] Mimic Sprite and Animations
-- [ ] Player Sword Animation
-- [ ] Player Pistol Animation
-- [ ] Player Throw Animation
+- [x] Player Sword Animation
+- [x] Player Pistol Animation
+- [x] Player Throw Animation
 - [ ] Player Idle
 - [ ] Player Shield Animation
 - [ ] Placeholder for Additional Enemy Sprites
