@@ -12,7 +12,6 @@ Colors:
 - [x] Player Throw Animation
 - [ ] Player Idle
 - [ ] Player Shield Animation
-- [ ] Placeholder for Additional Enemy Sprites
 - [ ] Shop Keeper
 
 ### Static Sprites
