@@ -1,3 +1,9 @@
+Colors:
+* `#f9ffb3` $\color{#f9ffb3}{\blacksquare}$
+* `#abcc47` $\color{#abcc47}{\blacksquare}$
+* `#3d8026` $\color{#3d8026}{\blacksquare}$
+* `#00131a` $\color{#00131a}{\blacksquare}$
+
 ### Animated Sprites
 - [x] Base Player Sprite
 - [x] Mimic Sprite and Animations
