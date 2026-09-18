@@ -18,7 +18,7 @@ Colors:
 - [ ] Health Potion Sprite
 - [ ] Armor Potion Sprite
 - [ ] Throwing Knife Sprite
-- [ ] Mimic Bait (Generic Food item?)
+- [x] Mimic Bait (Generic Food item?)
 - [x] Flintlock Pistol
 - [x] Rusty Sword
 - [x] Controller button sprites
