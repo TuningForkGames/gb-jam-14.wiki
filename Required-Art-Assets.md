@@ -20,9 +20,8 @@ Colors:
 - [ ] Armor Potion Sprite
 - [ ] Throwing Knife Sprite
 - [ ] Mimic Bait (Generic Food item?)
-- [ ] Flintlock Pistol
-- [ ] Rusty Sword
-- [ ] Shield
+- [x] Flintlock Pistol
+- [x] Rusty Sword
 - [x] Controller button sprites
 - [x] Base Dungeon Tiles
 - [ ] Dungeon Tile Variatons
